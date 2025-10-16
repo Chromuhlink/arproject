@@ -4,11 +4,9 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# Environment variables
-.env
-.env.local
-.env.production
-.env.development
+# Environment variables - keep these private
+.env*
+!.env.example
 
 # Firebase
 serviceAccountKey.json

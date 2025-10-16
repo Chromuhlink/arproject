@@ -43,37 +43,6 @@ window.addEventListener('load', () => {
 });
 ```
 
-## 📱 Deployment
-
-### Deploy to Vercel
-
-1. Install Vercel CLI:
-```bash
-npm i -g vercel
-```
-
-2. Deploy:
-```bash
-vercel
-```
-
-3. Follow the prompts to connect to your Vercel account
-
-### Deploy via GitHub
-
-1. Push to GitHub:
-```bash
-git add .
-git commit -m "Initial AR sculpture experience"
-git push origin main
-```
-
-2. Connect GitHub repo to Vercel:
-   - Go to [vercel.com](https://vercel.com)
-   - Click "Import Project"
-   - Select your GitHub repository
-   - Deploy automatically
-
 ## 🔧 Configuration
 
 ### Update Sculpture Location
@@ -124,22 +93,7 @@ ar-sculpture-experience/
 ├── package.json        # Project metadata
 ├── vercel.json        # Vercel configuration
 ├── .gitignore         # Git ignore rules
-├── .env.example       # Environment variables template
 └── README.md          # Documentation
-```
-
-## 🔐 Environment Variables
-
-Create `.env.local` for local development:
-
-```env
-FIREBASE_API_KEY=your_api_key
-FIREBASE_AUTH_DOMAIN=your_auth_domain
-FIREBASE_DATABASE_URL=your_database_url
-FIREBASE_PROJECT_ID=your_project_id
-FIREBASE_STORAGE_BUCKET=your_storage_bucket
-FIREBASE_MESSAGING_SENDER_ID=your_sender_id
-FIREBASE_APP_ID=your_app_id
 ```
 
 ## 🐛 Troubleshooting
