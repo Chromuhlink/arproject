@@ -1,0 +1,30 @@
+{
+  "name": "ar-sculpture-experience",
+  "version": "1.0.0",
+  "description": "Location-based AR installation with physical object interaction",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "build": "echo 'No build step required for static site'",
+    "preview": "open http://localhost:8000 && python3 -m http.server 8000"
+  },
+  "keywords": [
+    "AR",
+    "augmented-reality",
+    "ARjs",
+    "aframe",
+    "interactive-art",
+    "sculpture",
+    "GPS",
+    "location-based"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/ar-sculpture-experience.git"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
